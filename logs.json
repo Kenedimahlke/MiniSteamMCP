@@ -1,0 +1,265 @@
+[
+  {
+    "timestamp": "2025-12-03T08:31:32.012024",
+    "tool": "GerarRelatorioMarketplaceTool",
+    "input": {},
+    "output": {
+      "resumo": {
+        "jogo_mais_barato": {
+          "title": "Civilization VI",
+          "genre": "strategy",
+          "price": 5.99,
+          "sales": 10000000
+        },
+        "jogo_mais_caro": {
+          "title": "Elden Ring",
+          "genre": "rpg",
+          "price": 59.99,
+          "sales": 20000000
+        },
+        "jogo_mais_vendido": {
+          "title": "The Witcher 3",
+          "genre": "rpg",
+          "price": 39.99,
+          "sales": 40000000
+        },
+        "total_jogos_cadastrados": 8
+      },
+      "jogos": [
+        {
+          "title": "Elden Ring",
+          "genre": "rpg",
+          "price": 59.99,
+          "sales": 20000000
+        },
+        {
+          "title": "Hollow Knight",
+          "genre": "indie",
+          "price": 14.99,
+          "sales": 3000000
+        },
+        {
+          "title": "Cyberpunk 2077",
+          "genre": "action",
+          "price": 29.99,
+          "sales": 18000000
+        },
+        {
+          "title": "Stardew Valley",
+          "genre": "indie",
+          "price": 14.99,
+          "sales": 20000000
+        },
+        {
+          "title": "God of War",
+          "genre": "action",
+          "price": 49.99,
+          "sales": 19000000
+        },
+        {
+          "title": "Civilization VI",
+          "genre": "strategy",
+          "price": 5.99,
+          "sales": 10000000
+        },
+        {
+          "title": "The Witcher 3",
+          "genre": "rpg",
+          "price": 39.99,
+          "sales": 40000000
+        },
+        {
+          "title": "Terraria",
+          "genre": "indie",
+          "price": 9.99,
+          "sales": 35000000
+        }
+      ]
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-03T08:31:32.044433",
+    "tool": "BuscarJogoPorPrecoTool",
+    "input": {
+      "preco_maximo": 20.0
+    },
+    "output": {
+      "jogos": [
+        {
+          "title": "Civilization VI",
+          "genre": "strategy",
+          "price": 5.99,
+          "sales": 10000000
+        },
+        {
+          "title": "Terraria",
+          "genre": "indie",
+          "price": 9.99,
+          "sales": 35000000
+        },
+        {
+          "title": "Hollow Knight",
+          "genre": "indie",
+          "price": 14.99,
+          "sales": 3000000
+        },
+        {
+          "title": "Stardew Valley",
+          "genre": "indie",
+          "price": 14.99,
+          "sales": 20000000
+        }
+      ]
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-03T08:31:59.821962",
+    "tool": "GerarRelatorioMarketplaceTool",
+    "input": {},
+    "output": {
+      "resumo": {
+        "jogo_mais_barato": {
+          "title": "Civilization VI",
+          "genre": "strategy",
+          "price": 5.99,
+          "sales": 10000000
+        },
+        "jogo_mais_caro": {
+          "title": "Elden Ring",
+          "genre": "rpg",
+          "price": 59.99,
+          "sales": 20000000
+        },
+        "jogo_mais_vendido": {
+          "title": "The Witcher 3",
+          "genre": "rpg",
+          "price": 39.99,
+          "sales": 40000000
+        },
+        "total_jogos_cadastrados": 8
+      },
+      "jogos": [
+        {
+          "title": "Elden Ring",
+          "genre": "rpg",
+          "price": 59.99,
+          "sales": 20000000
+        },
+        {
+          "title": "Hollow Knight",
+          "genre": "indie",
+          "price": 14.99,
+          "sales": 3000000
+        },
+        {
+          "title": "Cyberpunk 2077",
+          "genre": "action",
+          "price": 29.99,
+          "sales": 18000000
+        },
+        {
+          "title": "Stardew Valley",
+          "genre": "indie",
+          "price": 14.99,
+          "sales": 20000000
+        },
+        {
+          "title": "God of War",
+          "genre": "action",
+          "price": 49.99,
+          "sales": 19000000
+        },
+        {
+          "title": "Civilization VI",
+          "genre": "strategy",
+          "price": 5.99,
+          "sales": 10000000
+        },
+        {
+          "title": "The Witcher 3",
+          "genre": "rpg",
+          "price": 39.99,
+          "sales": 40000000
+        },
+        {
+          "title": "Terraria",
+          "genre": "indie",
+          "price": 9.99,
+          "sales": 35000000
+        }
+      ]
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-03T08:31:59.913206",
+    "tool": "BuscarJogoPorGeneroTool",
+    "input": {
+      "genero": "rpg"
+    },
+    "output": {
+      "jogos": [
+        {
+          "title": "Elden Ring",
+          "genre": "rpg",
+          "price": 59.99,
+          "sales": 20000000
+        },
+        {
+          "title": "The Witcher 3",
+          "genre": "rpg",
+          "price": 39.99,
+          "sales": 40000000
+        }
+      ]
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-03T08:31:59.973407",
+    "tool": "BuscarJogoPorPrecoTool",
+    "input": {
+      "preco_maximo": 20.0
+    },
+    "output": {
+      "jogos": [
+        {
+          "title": "Civilization VI",
+          "genre": "strategy",
+          "price": 5.99,
+          "sales": 10000000
+        },
+        {
+          "title": "Terraria",
+          "genre": "indie",
+          "price": 9.99,
+          "sales": 35000000
+        },
+        {
+          "title": "Hollow Knight",
+          "genre": "indie",
+          "price": 14.99,
+          "sales": 3000000
+        },
+        {
+          "title": "Stardew Valley",
+          "genre": "indie",
+          "price": 14.99,
+          "sales": 20000000
+        }
+      ]
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-03T08:32:00.021811",
+    "tool": "BuscarJogoPorGeneroTool",
+    "input": {
+      "genero": "terror"
+    },
+    "output": "Erro: G\u00eanero 'terror' inv\u00e1lido. Permitidos: indie, action, strategy, rpg, adventure",
+    "status": "error"
+  }
+]
